@@ -107,13 +107,19 @@
 
 Эталоны для проверки — в конце каждой работы, в раскрывающемся блоке «Для преподавателя».
 
-### Демонстрационный вариант по основам Python (уроки 1–8)
+### Демо и четыре варианта по основам Python (уроки 1–8)
 
-Образец формата, **на оценку не идёт**. 10 заданий: 5 с выбором ответа, 2 с развёрнутым ответом, 3 на код (найти ошибку, предсказать вывод, дописать программу). Темы — уроки 1–8. Эталон спрятан в конце ноутбука.
+Один и тот же формат на 60 минут: 5 заданий с выбором ответа, 2 с развёрнутым ответом, 3 на код (найти ошибку, предсказать вывод, дописать программу). Демо **на оценку не идёт**. Варианты 1–4 покрывают уроки 1–8 разными формулировками. Эталон спрятан в конце ноутбука.
 
 | Вариант | Файл | Colab |
 |---------|------|-------|
 | Демо | [демо_самостоятельная_основы_python.ipynb](контрольные_работы/демо_самостоятельная_основы_python.ipynb) | [Открыть](https://colab.research.google.com/github/IgOrPiNgViN/AI_Python_Pioneer/blob/main/%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_python.ipynb) |
+| 1 | [вариант_1_самостоятельная_основы_python.ipynb](контрольные_работы/вариант_1_самостоятельная_основы_python.ipynb) | [Открыть](https://colab.research.google.com/github/IgOrPiNgViN/AI_Python_Pioneer/blob/main/%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82_1_%D1%81%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_python.ipynb) |
+| 2 | [вариант_2_самостоятельная_основы_python.ipynb](контрольные_работы/вариант_2_самостоятельная_основы_python.ipynb) | [Открыть](https://colab.research.google.com/github/IgOrPiNgViN/AI_Python_Pioneer/blob/main/%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82_2_%D1%81%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_python.ipynb) |
+| 3 | [вариант_3_самостоятельная_основы_python.ipynb](контрольные_работы/вариант_3_самостоятельная_основы_python.ipynb) | [Открыть](https://colab.research.google.com/github/IgOrPiNgViN/AI_Python_Pioneer/blob/main/%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82_3_%D1%81%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_python.ipynb) |
+| 4 | [вариант_4_самостоятельная_основы_python.ipynb](контрольные_работы/вариант_4_самостоятельная_основы_python.ipynb) | [Открыть](https://colab.research.google.com/github/IgOrPiNgViN/AI_Python_Pioneer/blob/main/%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82_4_%D1%81%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_python.ipynb) |
+
+Варианты 1–4 одинаковы по структуре и покрывают уроки 1–8, формулировки разные. На занятии выдаётся один вариант. Эталон — в конце ноутбука, в блоке «Для преподавателя».
 
 ---
 
